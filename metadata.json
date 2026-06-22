@@ -1,0 +1,6 @@
+{
+  "name": "PantryChef Recipe Finder",
+  "description": "Unlock recipe creations using exactly what is in your pantry. Search by ingredients, dietary filters, cook with step-by-step guides, manage your shopping checklist, and customize recipes with Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
